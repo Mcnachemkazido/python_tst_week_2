@@ -1,1 +1,11 @@
-ECHO is on.
+from core.deck import *
+from core.game_logic import *
+
+
+if __name__ == "__main__":
+    deck = build_standard_deck()
+    new_deck =  shuffle_by_suit(deck)
+    player = {"hand": []}
+    dealer = {"hand": []}
+    run_full_game(new_deck,player,dealer)
+
